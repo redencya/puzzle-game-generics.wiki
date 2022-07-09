@@ -1,4 +1,4 @@
-## Definition
+# Definition
 StreamInterface is a general purpose class, meant to handle Input/Output objects in the game.
 This class is extendible, and has multiple implementations.
 
@@ -16,3 +16,11 @@ This class is extendible, and has multiple implementations.
 
 ![image](https://user-images.githubusercontent.com/65304194/178113945-75526913-7757-45f2-b459-e43a4523c7cf.png)
 > This is how the StreamInterface properties appear in Inspector.
+
+# Implementation examples
+
+## GateStream
+
+## ButtonStream
+
+## DoorStream
