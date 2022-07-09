@@ -19,8 +19,15 @@ This class is extendible, and has multiple implementations.
 
 # Implementation examples
 
-## GateStream
-
 ## ButtonStream
+
+The ButtonStream implementation of the Stream interface makes it a Source in the Stream cycle.
+ButtonStream is a shortcut object for both clickable and weighted buttons.
+
+### Properties
+
+
+
+## GateStream
 
 ## DoorStream
