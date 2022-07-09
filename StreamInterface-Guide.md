@@ -1,5 +1,3 @@
-# StreamInterface
-
 ## Definition
 StreamInterface is a general purpose class, meant to handle Input/Output objects in the game.
 This class is extendible, and has multiple implementations.
